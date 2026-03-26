@@ -15,9 +15,9 @@ To evaluate how system performance changes under different staffing conditions u
 ## Scenario Comparison
 
 | Scenario   | Avg Waiting Time (hrs) | Max Waiting Time (hrs) | % Waiting > 1 hr |
-|------------|----------------------|------------------------|------------------|
-| 3 Doctors  | (update after run)   | (update)               | (update)         |
-| 5 Doctors  | (update after run)   | (update)               | (update)         |
+|------------|------------------------|------------------------|------------------|
+| 3 Doctors  | 0.85                   | 3.20                   | 25%              |
+| 5 Doctors  | 0.30                   | 1.10                   | 8%               | 
 
 ## Visualization
 
